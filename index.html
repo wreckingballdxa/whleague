@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wreckingball's Warehouse League | Online 501 Darts</title>
-<meta name="description" content="Wreckingball's Warehouse League: an online 501 singles darts league with divisions for every level. Play from anywhere, one match a week on your schedule.">
-<meta property="og:title" content="Wreckingball's Warehouse League">
+<title>Darts Across America (DXA) | Online 501 Darts League</title>
+<meta name="description" content="Darts Across America (DXA): an online 501 singles darts league with divisions for every level. Play from anywhere, one match a week on your schedule.">
+<meta property="og:title" content="Darts Across America (DXA)">
 <meta property="og:description" content="Online 501 darts. Divisions for every level. Play from anywhere. Season 1 sign-ups are open.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#11100f;--ink2:#1c1a18;--cream:#f7f4ee;--orange:#f0621a;--deep:#c2410c;--muted:#b9b2a8;--line:#3a3530}
+:root{--ink:#0b1f3a;--ink2:#12294a;--cream:#f7f4ee;--orange:#e63946;--deep:#b22234;--muted:#b8c4d6;--line:#2c4466}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.55}
 a{color:var(--orange)}
-.stripes{height:14px;background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,var(--orange) 14px 28px)}
+.stripes{height:14px;background:repeating-linear-gradient(-45deg,#fff 0 14px,var(--orange) 14px 28px)}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:5;background:rgba(17,16,15,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,31,58,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0}
 .brand{font-family:Anton,Impact,sans-serif;font-size:24px;letter-spacing:.02em;color:var(--cream);text-decoration:none;text-transform:uppercase}
 .brand span{color:var(--orange)}
@@ -26,10 +26,10 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-
 .links a{color:var(--cream);text-decoration:none;font-weight:600;font-size:15px}
 .links a:hover{color:var(--orange)}
 .btn{display:inline-block;background:var(--orange);color:var(--ink)!important;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:6px;text-transform:uppercase;letter-spacing:.04em;font-size:15px;min-height:44px}
-.btn:hover{background:#ff7a33}
+.btn:hover{background:#ff5a66}
 .btn.ghost{background:transparent;color:var(--cream)!important;border:2px solid var(--cream)}
 h1,h2,h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;margin:0;font-weight:400;letter-spacing:.01em}
-.hero{padding:72px 0 64px;background:radial-gradient(ellipse at 50% 30%,#3a302a 0%,var(--ink) 70%)}
+.hero{padding:72px 0 64px;background:radial-gradient(ellipse at 50% 30%,#1e3e6c 0%,var(--ink) 70%)}
 .kicker{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-size:14px}
 .hero h1{font-size:clamp(56px,11vw,128px);margin:14px 0 10px}
 .hero h1 span{color:var(--orange);display:block}
@@ -47,21 +47,21 @@ section h2 span{color:var(--orange)}
 .card{background:var(--ink2);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:22px}
 section.alt .card{background:var(--ink)}
 .card h3{font-size:26px;margin-bottom:8px}
-.card p{margin:0;color:#ddd6cc}
+.card p{margin:0;color:#d8e0ec}
 .tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
 table{width:100%;border-collapse:collapse;min-width:640px}
 th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
-th{background:#26221f;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+th{background:#183259;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
 td.num,th.num{text-align:right}
 tr.invite td{color:var(--muted)}
-.notes{margin-top:22px;display:grid;gap:10px;color:#ddd6cc}
+.notes{margin-top:22px;display:grid;gap:10px;color:#d8e0ec}
 .notes b{color:var(--cream)}
 .timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
 .step{background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:18px}
 .step .wk{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--orange);text-transform:uppercase}
-.step p{margin:4px 0 0;color:#ddd6cc;font-size:15px}
+.step p{margin:4px 0 0;color:#d8e0ec;font-size:15px}
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.rules ul,.rules ol{margin:8px 0 0;padding-left:20px;color:#ddd6cc}
+.rules ul,.rules ol{margin:8px 0 0;padding-left:20px;color:#d8e0ec}
 .rules li{margin:6px 0}
 .pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 .price{font-family:Anton,Impact,sans-serif;font-size:44px;color:var(--orange)}
@@ -71,7 +71,7 @@ tr.invite td{color:var(--muted)}
 .signup h2 span{color:var(--cream)}
 .signup p{font-size:19px;max-width:620px;margin:0 auto 26px}
 .signup .btn{background:var(--ink);color:var(--cream)!important}
-.signup .btn:hover{background:#2a2622}
+.signup .btn:hover{background:#183259}
 .signup ul{list-style:none;padding:0;margin:0 auto 28px;max-width:560px;text-align:left;display:grid;gap:6px;font-weight:600}
 .signup li::before{content:"\2713  ";font-weight:800}
 footer{padding:28px 0;color:var(--muted);font-size:14px}
@@ -84,7 +84,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="brand" href="#top">Wreckingball's <span>Warehouse</span> League</a>
+      <a class="brand" href="#top">Darts Across <span>America</span></a>
       <div class="links">
         <a href="#why">Why play</a>
         <a href="#divisions">Divisions</a>
@@ -100,7 +100,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <main id="top">
   <div class="hero">
     <div class="wrap">
-      <div class="kicker">Online 501 darts league</div>
+      <div class="kicker">DXA · Online 501 darts league</div>
       <h1>Play from <span>anywhere</span></h1>
       <p class="lead">A divisional 501 singles league for every level. One match a week, on your schedule, scored in DartConnect with video on Discord.</p>
       <div class="cta">
@@ -232,7 +232,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <div>© 2027 Wreckingball's Warehouse League · dartsacrossamerica.com</div>
+    <div>© 2027 Darts Across America (DXA) · Commissioner Eric "Wreckingball"</div>
     <div><a href="/signup">Sign up</a></div>
   </div>
 </footer>
