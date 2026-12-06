@@ -58,6 +58,7 @@ tr.invite td{color:var(--muted)}
 .notes b{color:var(--cream)}
 .timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
 .step{background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:18px}
+section:not(.alt) .step{background:var(--ink2)}
 .step .wk{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--orange);text-transform:uppercase}
 .step p{margin:4px 0 0;color:#d8e0ec;font-size:15px}
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
@@ -74,6 +75,12 @@ tr.invite td{color:var(--muted)}
 .signup .btn:hover{background:#183259}
 .signup ul{list-style:none;padding:0;margin:0 auto 28px;max-width:560px;text-align:left;display:grid;gap:6px;font-weight:600}
 .signup li::before{content:"\2713  ";font-weight:800}
+.post{background:var(--ink);border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:8px;padding:28px;max-width:820px}
+.post .meta{color:var(--orange);font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.post h3{font-size:clamp(28px,4vw,40px);margin:10px 0 14px}
+.post p{color:#d8e0ec;margin:0 0 14px}
+.post ul{color:#d8e0ec;margin:0 0 18px;padding-left:20px}
+.post li{margin:4px 0}
 footer{padding:28px 0;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:640px){.links a:not(.btn){display:none}section{padding:56px 0}}
@@ -86,6 +93,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <nav aria-label="Main">
       <a class="brand" href="#top">Darts Across <span>America</span></a>
       <div class="links">
+        <a href="#news">News</a>
         <a href="#why">Why play</a>
         <a href="#divisions">Divisions</a>
         <a href="#season">Season</a>
@@ -116,7 +124,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </div>
 
-  <section id="why" class="alt">
+  <section id="news" class="alt">
+    <div class="wrap">
+      <h2>League <span>news</span></h2>
+      <article class="post">
+        <div class="meta">December 6, 2026 · From the Commissioner</div>
+        <h3>Darts Across America launches, and Season 1 sign-ups are open</h3>
+        <p>Darts Across America (DXA) is officially live. DXA is an online 501 singles league built for players at every level. Play from your own board, one match a week, on a day and time that works for you and your opponent. Every match is scored in DartConnect and played on camera over Discord.</p>
+        <p>Season 1 runs 10 weeks: seven round-robin weeks, two makeup weeks, and an online Finals Night on March 15, 2027. Players are placed in divisions by 3-dart average, from Development all the way up to Elite and the invite-only Invite division, with Ladies and Youth divisions too. The top two in each division move up after every season and the bottom two move down, so there is always something to play for.</p>
+        <ul>
+          <li><b>Sign-ups close:</b> Sunday, January 3, 2027</li>
+          <li><b>Divisions announced:</b> Friday, January 8</li>
+          <li><b>Week 1 begins:</b> Monday, January 11</li>
+          <li><b>Entry:</b> $50 to $200 depending on division. Youth play free.</li>
+        </ul>
+        <p>Spots are limited to 8 players per division, so sign up early, rank your top three divisions, and bring a friend. Join the DXA Discord to meet other players, get your camera verified and start practicing.</p>
+        <div class="cta">
+          <a class="btn" href="/signup">Sign up for Season 1</a>
+          <a class="btn ghost" href="https://discord.gg/dejSVktB2">Join the Discord</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="why">
     <div class="wrap">
       <h2>Why <span>play</span></h2>
       <p class="sub">Competitive darts without leaving home, against players at your level.</p>
@@ -129,7 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section id="divisions">
+  <section id="divisions" class="alt">
     <div class="wrap">
       <h2>Divisions &amp; <span>fees</span></h2>
       <p class="sub">Adults 21 and over are placed by 3-dart average (3DA). Every division holds 8 players, and any level can run more than one division when sign-ups allow.</p>
@@ -157,7 +188,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section id="season" class="alt">
+  <section id="season">
     <div class="wrap">
       <h2>How a season <span>works</span></h2>
       <p class="sub">Ten weeks of play, then a three-week break for sign-ups. About four seasons a year.</p>
@@ -174,7 +205,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section id="rules">
+  <section id="rules" class="alt">
     <div class="wrap">
       <h2>The <span>essentials</span></h2>
       <p class="sub">The key rules at a glance. The full rulebook is shared with every player at sign-up.</p>
@@ -202,7 +233,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section id="sponsors" class="alt">
+  <section id="sponsors">
     <div class="wrap">
       <h2>Become a <span>sponsor</span></h2>
       <p class="sub">Put your business in front of 40+ dart players, every week of every season.</p>
