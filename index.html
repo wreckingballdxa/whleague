@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wreckingball's Warehouse League | Online 501 Darts</title>
+<meta name="description" content="Wreckingball's Warehouse League: an online 501 singles darts league with divisions for every level. Play from anywhere, one match a week on your schedule.">
+<meta property="og:title" content="Wreckingball's Warehouse League">
+<meta property="og:description" content="Online 501 darts. Divisions for every level. Play from anywhere. Season 1 sign-ups are open.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#11100f;--ink2:#1c1a18;--cream:#f7f4ee;--orange:#f0621a;--deep:#c2410c;--muted:#b9b2a8;--line:#3a3530}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:var(--orange)}
+.stripes{height:14px;background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,var(--orange) 14px 28px)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(17,16,15,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0}
+.brand{font-family:Anton,Impact,sans-serif;font-size:24px;letter-spacing:.02em;color:var(--cream);text-decoration:none;text-transform:uppercase}
+.brand span{color:var(--orange)}
+.links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.links a{color:var(--cream);text-decoration:none;font-weight:600;font-size:15px}
+.links a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:var(--ink)!important;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:6px;text-transform:uppercase;letter-spacing:.04em;font-size:15px;min-height:44px}
+.btn:hover{background:#ff7a33}
+.btn.ghost{background:transparent;color:var(--cream)!important;border:2px solid var(--cream)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;margin:0;font-weight:400;letter-spacing:.01em}
+.hero{padding:72px 0 64px;background:radial-gradient(ellipse at 50% 30%,#3a302a 0%,var(--ink) 70%)}
+.kicker{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-size:14px}
+.hero h1{font-size:clamp(56px,11vw,128px);margin:14px 0 10px}
+.hero h1 span{color:var(--orange);display:block}
+.hero p.lead{font-size:clamp(18px,2.4vw,22px);max-width:640px;margin:0 0 28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.dates{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:2px solid var(--line)}
+.dates div{font-size:14px;color:var(--muted)}
+.dates b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;color:var(--cream);text-transform:uppercase}
+section{padding:72px 0}
+section.alt{background:var(--ink2)}
+section h2{font-size:clamp(40px,6vw,64px);margin-bottom:12px}
+section h2 span{color:var(--orange)}
+.sub{color:var(--muted);max-width:680px;margin:0 0 32px;font-size:18px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--ink2);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:22px}
+section.alt .card{background:var(--ink)}
+.card h3{font-size:26px;margin-bottom:8px}
+.card p{margin:0;color:#ddd6cc}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{background:#26221f;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+td.num,th.num{text-align:right}
+tr.invite td{color:var(--muted)}
+.notes{margin-top:22px;display:grid;gap:10px;color:#ddd6cc}
+.notes b{color:var(--cream)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.step{background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:18px}
+.step .wk{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--orange);text-transform:uppercase}
+.step p{margin:4px 0 0;color:#ddd6cc;font-size:15px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.rules ul,.rules ol{margin:8px 0 0;padding-left:20px;color:#ddd6cc}
+.rules li{margin:6px 0}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.price{font-family:Anton,Impact,sans-serif;font-size:44px;color:var(--orange)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
+.signup{text-align:center;background:var(--orange);color:var(--ink)}
+.signup h2 span{color:var(--cream)}
+.signup p{font-size:19px;max-width:620px;margin:0 auto 26px}
+.signup .btn{background:var(--ink);color:var(--cream)!important}
+.signup .btn:hover{background:#2a2622}
+.signup ul{list-style:none;padding:0;margin:0 auto 28px;max-width:560px;text-align:left;display:grid;gap:6px;font-weight:600}
+.signup li::before{content:"\2713  ";font-weight:800}
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:640px){.links a:not(.btn){display:none}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<div class="stripes" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#top">Wreckingball's <span>Warehouse</span> League</a>
+      <div class="links">
+        <a href="#why">Why play</a>
+        <a href="#divisions">Divisions</a>
+        <a href="#season">Season</a>
+        <a href="#rules">Rules</a>
+        <a href="#sponsors">Sponsors</a>
+        <a class="btn" href="/signup">Sign up</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="kicker">Online 501 darts league</div>
+      <h1>Play from <span>anywhere</span></h1>
+      <p class="lead">A divisional 501 singles league for every level. One match a week, on your schedule, scored in DartConnect with video on Discord.</p>
+      <div class="cta">
+        <a class="btn" href="/signup">Sign up for Season 1</a>
+        <a class="btn ghost" href="#season">How it works</a>
+      </div>
+      <div class="dates">
+        <div><b>Jan 3, 2027</b>Sign-ups close</div>
+        <div><b>Jan 8</b>Divisions announced</div>
+        <div><b>Jan 11</b>Week 1 begins</div>
+        <div><b>Mar 15</b>Online Finals Night</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="why" class="alt">
+    <div class="wrap">
+      <h2>Why <span>play</span></h2>
+      <p class="sub">Competitive darts without leaving home, against players at your level.</p>
+      <div class="grid4">
+        <div class="card"><h3>Grow your game</h3><p>Every match is tracked in DartConnect, so you can watch your 3-dart average climb season after season.</p></div>
+        <div class="card"><h3>Meet new players</h3><p>Seven new opponents every season, and a community that keeps growing beyond Northern California.</p></div>
+        <div class="card"><h3>Play at your level</h3><p>Divisions are set by 3-dart average. The top 2 move up and the bottom 2 move down every season.</p></div>
+        <div class="card"><h3>Your schedule</h3><p>No set league night. Play one match a week on any day and time you and your opponent agree on.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="divisions">
+    <div class="wrap">
+      <h2>Divisions &amp; <span>fees</span></h2>
+      <p class="sub">Adults 21 and over are placed by 3-dart average (3DA). Every division holds 8 players, and any level can run more than one division when sign-ups allow.</p>
+      <div class="tablebox">
+        <table>
+          <thead><tr><th>Division</th><th>3DA range</th><th>Match</th><th>Finals</th><th class="num">Entry</th><th class="num">1st</th><th class="num">2nd</th></tr></thead>
+          <tbody>
+            <tr class="invite"><td>Invite <small>(by invitation)</small></td><td>80.01 and up</td><td>First to 13</td><td>First to 15</td><td class="num">$200</td><td class="num">$800</td><td class="num">$400</td></tr>
+            <tr><td>Elite</td><td>65.01–80.00</td><td>First to 11</td><td>First to 13</td><td class="num">$200</td><td class="num">$800</td><td class="num">$400</td></tr>
+            <tr><td>Masters</td><td>55.01–65.00</td><td>First to 9</td><td>First to 11</td><td class="num">$100</td><td class="num">$400</td><td class="num">$200</td></tr>
+            <tr><td>Premier</td><td>45.01–55.00</td><td>First to 7</td><td>First to 9</td><td class="num">$100</td><td class="num">$400</td><td class="num">$200</td></tr>
+            <tr><td>Club</td><td>35.01–45.00</td><td>First to 6</td><td>First to 8</td><td class="num">$50</td><td class="num">$200</td><td class="num">$100</td></tr>
+            <tr><td>Development</td><td>35.00 and below</td><td>First to 5</td><td>First to 7</td><td class="num">$50</td><td class="num">$200</td><td class="num">$100</td></tr>
+            <tr><td>Ladies</td><td>Any</td><td>First to 7</td><td>First to 9</td><td class="num">$100</td><td class="num">$400</td><td class="num">$200</td></tr>
+            <tr><td>Youth <small>(20 and under)</small></td><td>Up to 55.00</td><td>First to 7</td><td>First to 9</td><td class="num">Free</td><td class="num">$200</td><td class="num">$100</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="notes">
+        <div><b>New players</b> with no verifiable average start in Premier.</div>
+        <div><b>Ladies</b> can play any adult division their average qualifies for, or choose the Ladies division for ladies-only play.</div>
+        <div><b>Youth</b> is open to players 20 or under as of Week 1, up to a 55.00 average. Youth prizes are sponsor-funded.</div>
+        <div><b>Invite</b> is by invitation only and isn't a sign-up choice.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="season" class="alt">
+    <div class="wrap">
+      <h2>How a season <span>works</span></h2>
+      <p class="sub">Ten weeks of play, then a three-week break for sign-ups. About four seasons a year.</p>
+      <div class="timeline">
+        <div class="step"><div class="wk">Weeks 1–4</div><p>Round robin. One match a week.</p></div>
+        <div class="step"><div class="wk">Week 5</div><p>Makeup week to catch up postponed matches.</p></div>
+        <div class="step"><div class="wk">Weeks 6–8</div><p>Round robin finishes: you've played everyone in your division.</p></div>
+        <div class="step"><div class="wk">Week 9</div><p>Final makeup week. Standings lock Sunday night.</p></div>
+        <div class="step"><div class="wk">Week 10</div><p>Online Finals Night: top 4 play for the title, everyone else plays the handicap cricket side event.</p></div>
+      </div>
+      <div class="tags">
+        <span>Full schedule posted before Week 1</span><span>Respond to match requests within 24 hours</span><span>Schedule, results &amp; standings on DartConnect</span><span>Ties broken by season 3DA</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <h2>The <span>essentials</span></h2>
+      <p class="sub">The key rules at a glance. The full rulebook is shared with every player at sign-up.</p>
+      <div class="rules">
+        <div class="card"><h3>Game</h3><ul>
+          <li>501, straight in, double out.</li>
+          <li>Bull-up for first throw, then alternate every leg.</li>
+          <li>Steel-tip only, regulation height and distance.</li>
+          <li>Online by default; in person at any venue when both players agree.</li></ul></div>
+        <div class="card"><h3>Throw &amp; score</h3><ol>
+          <li>Throw, then pause.</li>
+          <li>Score it in DartConnect and call it out loud.</li>
+          <li>Pull your darts: singles first, with a clear view of triples and the final double.</li>
+          <li>Never record fewer darts than you used.</li></ol></div>
+        <div class="card"><h3>Camera &amp; sound</h3><ul>
+          <li>Camera shows the whole board; checked by an admin before the season.</li>
+          <li>Show your faces before the match starts.</li>
+          <li>Music and headphones are fine, as long as you can both hear each other's calls.</li>
+          <li>Push-to-talk recommended.</li></ul></div>
+        <div class="card"><h3>Conduct</h3><ul>
+          <li>Cheating is not tolerated, and admins may watch any match.</li>
+          <li>More than 30 minutes late without notice is a forfeit.</li>
+          <li>Full refunds only before sign-ups close.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sponsors" class="alt">
+    <div class="wrap">
+      <h2>Become a <span>sponsor</span></h2>
+      <p class="sub">Put your business in front of 40+ dart players, every week of every season.</p>
+      <div class="pk">
+        <div class="card"><h3>Youth Division</h3><div class="price">$300</div><p>Per season, 1 available. Funds the Youth prizes so youth players compete free, with "Youth Division presented by" naming and your logo on every Youth post.</p></div>
+        <div class="card"><h3>Division Sponsor</h3><div class="price">$100</div><p>Per division, per season. Your name on the division, your logo on its social media posts, and a tag in the weekly results.</p></div>
+      </div>
+      <div class="tags"><span>Weekly shout-outs</span><span>Match of the Week</span><span>Player highlights</span><span>Player spotlights</span></div>
+      <p class="sub" style="margin-top:24px">Interested? Contact Eric "Wreckingball" at <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a>.</p>
+    </div>
+  </section>
+
+  <section class="signup" id="signup">
+    <div class="wrap">
+      <h2>Season 1 <span>sign-ups open</span></h2>
+      <p>Sign-ups close Sunday, January 3, 2027. Have these ready:</p>
+      <ul>
+        <li>Cell phone, email and Facebook profile link</li>
+        <li>DartConnect and Discord usernames</li>
+        <li>Your average from a competition card</li>
+        <li>Your top 3 division choices</li>
+      </ul>
+      <a class="btn" href="/signup">Sign up now</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2027 Wreckingball's Warehouse League · dartsacrossamerica.com</div>
+    <div><a href="/signup">Sign up</a></div>
+  </div>
+</footer>
+<div class="stripes" aria-hidden="true"></div>
+</body>
+</html>
