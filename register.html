@@ -51,6 +51,13 @@ table.div td.fee{color:var(--blue);font-weight:700;white-space:nowrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:var(--blue);color:#05121a;font-weight:800;text-decoration:none;box-shadow:0 0 16px rgba(51,209,255,.5)}
 .btn:hover{color:#05121a;background:#7fe3ff}
 .btn.pp{background:var(--glow)}
+.paygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 4px}
+.paycard{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:14px;border:1px solid rgba(51,209,255,.45);background:#0c0c13;text-decoration:none;color:var(--glow);transition:box-shadow .15s,border-color .15s}
+.paycard:hover{border-color:var(--blue);box-shadow:0 0 18px rgba(51,209,255,.45);color:var(--glow)}
+.paycard .amt{font-family:Anton,Impact,sans-serif;font-size:34px;color:var(--blue);line-height:1}
+.paycard .who{font-size:14px;color:#dddce4;min-height:20px}
+.paycard .go{margin-top:8px;align-self:flex-start;padding:7px 14px;border-radius:999px;background:var(--blue);color:#05121a;font-weight:800;font-size:14px}
+@media (max-width:640px){.paygrid{grid-template-columns:1fr}}
 .soon{display:none;padding:12px 16px;border-radius:12px;border:1px dashed rgba(255,45,111,.6);color:#f2dbe3;font-size:15px}
 </style>
 </head>
@@ -94,12 +101,13 @@ table.div td.fee{color:var(--blue);font-weight:700;white-space:nowrap}
 
   <h2 id="pay">Pay your <span>entry</span></h2>
   <div class="panel">
-    <p style="margin:0">Pay the entry for the division you're placed in. Put your <b>full name</b> in the payment note. Refunds are only given before sign-ups close (Sunday, January 3, 2027); once divisions are set on January 8, you're locked in.</p>
-    <div class="pay" id="paybtns">
-      <a class="btn" id="venmo" href="#" target="_blank" rel="noopener">Pay with Venmo</a>
-      <a class="btn pp" id="paypal" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+    <p style="margin:0">Pay the entry for the division you're placed in, using the same name you registered with. Refunds are only given before sign-ups close (Sunday, January 3, 2027); once divisions are set on January 8, you're locked in.</p>
+    <div class="paygrid">
+      <a class="paycard" href="https://www.paypal.com/ncp/payment/XL6HWWU3EZRPC" target="_blank" rel="noopener"><span class="amt">$200</span><span class="who">Elite · Invite</span><span class="go">Pay now</span></a>
+      <a class="paycard" href="https://www.paypal.com/ncp/payment/YFGSF7RLWMWM8" target="_blank" rel="noopener"><span class="amt">$100</span><span class="who">Masters · Premier · Ladies</span><span class="go">Pay now</span></a>
+      <a class="paycard" href="https://www.paypal.com/ncp/payment/R77R52J3323XQ" target="_blank" rel="noopener"><span class="amt">$50</span><span class="who">Club · Development</span><span class="go">Pay now</span></a>
     </div>
-    <div class="soon" id="paysoon">Payment links go live once divisions are announced on Friday, January 8. We'll also message you your division and amount.</div>
+    <p class="note">Secure checkout through PayPal. Pay with PayPal, Venmo, Apple Pay, Pay Later, or any debit or credit card; no PayPal account needed. Not sure of your division yet? Wait for your placement on January 8, then pay.</p>
     <p class="note">Youth players don't pay. Questions? <a href="mailto:dartsacrossamerica@gmail.com">dartsacrossamerica@gmail.com</a></p>
   </div>
 
@@ -110,19 +118,11 @@ table.div td.fee{color:var(--blue);font-weight:700;white-space:nowrap}
 </main>
 <div class="stripes" aria-hidden="true"></div>
 <script>
-// Payment links: paste the business Venmo and PayPal links here when they're ready.
-var PAY = { venmo: '', paypal: '' };
 (function () {
   var base = 'https://docs.google.com/forms/d/e/1FAIpQLScFtp3jLVZrPL2YYavTr-nM_K8k2khMMJh45QvE1Redq97-Zg/viewform';
   var q = location.search.replace(/^\?/, '');
   document.getElementById('regform').src = base + '?embedded=true' + (q ? '&' + q : '');
   document.getElementById('regdirect').href = base + (q ? '?' + q : '');
-  var any = false;
-  ['venmo', 'paypal'].forEach(function (k) {
-    var a = document.getElementById(k);
-    if (PAY[k]) { a.href = PAY[k]; any = true; } else { a.style.display = 'none'; }
-  });
-  if (!any) { document.getElementById('paybtns').style.display = 'none'; document.getElementById('paysoon').style.display = 'block'; }
 })();
 </script>
 </body>
