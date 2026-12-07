@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player Registration | Darts Across America (DXA)</title>
+<meta name="description" content="Finish your Darts Across America (DXA) Season 1 player registration: verify your average, pick your divisions and pay your entry.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/yellowtail.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anton;src:url(/assets/fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Yellowtail;src:url(/assets/fonts/yellowtail.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#050507;--glow:#fff8f2;--blue:#33d1ff;--hot:#ff2d6f;--muted:#b9b9c6;--line:#24242e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 60% 50% at 10% 0%,rgba(51,209,255,.14),transparent 70%),radial-gradient(ellipse 50% 50% at 100% 100%,rgba(255,45,111,.12),transparent 70%),var(--bg);background-attachment:fixed;color:var(--glow);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:var(--blue)}a:hover{color:#7fe3ff}
+.stripes{height:4px;background:linear-gradient(90deg,var(--blue),var(--hot));box-shadow:0 0 14px rgba(51,209,255,.7)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand img{height:44px;width:auto;display:block}
+.back{color:var(--glow);font-weight:600;text-decoration:none;white-space:nowrap}
+.back:hover{color:var(--blue);text-shadow:0 0 10px rgba(51,209,255,.8)}
+.intro{padding:30px 0 18px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0 0 12px;color:var(--blue);text-shadow:0 0 14px rgba(51,209,255,.5)}
+h1 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);font-size:1.15em;text-shadow:0 0 6px rgba(255,45,111,.9),0 0 18px rgba(255,45,111,.7),0 0 34px rgba(255,45,111,.4)}
+.intro p{margin:0 0 6px;color:#dddce4}
+.formbox{background:#fff;border-radius:14px;overflow:hidden;margin:8px 0 18px;border:2px solid rgba(51,209,255,.55);box-shadow:0 0 26px rgba(51,209,255,.25)}
+.formbox iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:720px;border:0}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:0 0 18px}
+.steps li{counter-increment:s;background:var(--card,#121219);border:1px solid var(--line,#24242e);border-radius:12px;padding:14px 16px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#05121a;font-weight:800;margin-bottom:8px}
+.steps b{display:block;color:var(--glow);font-size:17px}
+.steps span{font-size:14px;color:var(--muted,#b9b9c6)}
+@media (max-width:720px){.steps{grid-template-columns:1fr}}
+.alt{font-size:14px;color:var(--muted);padding-bottom:28px}
+@media (max-width:560px){.brand img{height:auto;width:min(52vw,220px)}.back{font-size:14px}}
+.panel{background:#121219;border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 18px}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(28px,4.4vw,40px);line-height:1.1;margin:28px 0 12px;color:var(--blue);text-shadow:0 0 12px rgba(51,209,255,.45)}
+h2 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);font-size:1.15em;text-shadow:0 0 6px rgba(255,45,111,.9),0 0 18px rgba(255,45,111,.6)}
+table.div{width:100%;border-collapse:collapse;font-size:15px}
+table.div th,table.div td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+table.div th{color:var(--muted);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+table.div td:first-child{font-weight:700;color:var(--glow)}
+table.div td.fee{color:var(--blue);font-weight:700;white-space:nowrap}
+.note{font-size:14px;color:var(--muted);margin:10px 0 0}
+.pay{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:var(--blue);color:#05121a;font-weight:800;text-decoration:none;box-shadow:0 0 16px rgba(51,209,255,.5)}
+.btn:hover{color:#05121a;background:#7fe3ff}
+.btn.pp{background:var(--glow)}
+.soon{display:none;padding:12px 16px;border-radius:12px;border:1px dashed rgba(255,45,111,.6);color:#f2dbe3;font-size:15px}
+</style>
+</head>
+<body>
+<div class="stripes" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/" aria-label="Darts Across America home"><img src="/assets/logo-horizontal.png" alt="Darts Across America" width="900" height="146"></a>
+      <a class="back" href="/">&larr; League info</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <h1>Player <span>registration</span></h1>
+    <p>Step 2 of 3. Please finish by Tuesday, January 5, 2027, using the same email you signed up with. Divisions are announced Friday, January 8.</p>
+  </div>
+
+  <div class="panel">
+    <table class="div">
+      <thead><tr><th>Division</th><th>3-dart average</th><th>Entry</th></tr></thead>
+      <tbody>
+        <tr><td>Invite</td><td>80.01 and up, by invitation only</td><td class="fee">$200</td></tr>
+        <tr><td>Elite</td><td>65.01 to 80</td><td class="fee">$200</td></tr>
+        <tr><td>Masters</td><td>55.01 to 65</td><td class="fee">$100</td></tr>
+        <tr><td>Premier</td><td>45.01 to 55</td><td class="fee">$100</td></tr>
+        <tr><td>Club</td><td>35.01 to 45</td><td class="fee">$50</td></tr>
+        <tr><td>Development</td><td>35 and under</td><td class="fee">$50</td></tr>
+        <tr><td>Ladies</td><td>Ladies-only play, any average</td><td class="fee">$100</td></tr>
+        <tr><td>Youth</td><td>20 and under, up to 55</td><td class="fee">Free</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Rank your top 3 in the form below. You'll be placed in your highest choice that your verified average qualifies for and that has room. No verifiable average? You start in Premier.</p>
+  </div>
+
+  <div class="formbox">
+    <iframe id="regform" title="DXA Season 1 player registration form" loading="eager">Loading the registration form…</iframe>
+  </div>
+  <p class="alt">Form not loading? <a id="regdirect" href="https://docs.google.com/forms/d/e/1FAIpQLScFtp3jLVZrPL2YYavTr-nM_K8k2khMMJh45QvE1Redq97-Zg/viewform">Open it in Google Forms</a>.</p>
+
+  <h2 id="pay">Pay your <span>entry</span></h2>
+  <div class="panel">
+    <p style="margin:0">Pay the entry for the division you're placed in. Put your <b>full name</b> in the payment note. Refunds are only given before sign-ups close (Sunday, January 3, 2027); once divisions are set on January 8, you're locked in.</p>
+    <div class="pay" id="paybtns">
+      <a class="btn" id="venmo" href="#" target="_blank" rel="noopener">Pay with Venmo</a>
+      <a class="btn pp" id="paypal" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+    </div>
+    <div class="soon" id="paysoon">Payment links go live once divisions are announced on Friday, January 8. We'll also message you your division and amount.</div>
+    <p class="note">Youth players don't pay. Questions? <a href="mailto:dartsacrossamerica@gmail.com">dartsacrossamerica@gmail.com</a></p>
+  </div>
+
+  <h2>Then get <span>verified</span></h2>
+  <div class="panel">
+    <p style="margin:0">On our <a href="https://discord.gg/dejSVktB2">Discord</a>: post your card screenshot in <b>#average-check</b>, a photo of you at your board in <b>#introductions</b>, and get your camera checked in <b>#cam-check</b>. Once everything checks out you get the <b>✅ DXA Verified</b> tag.</p>
+  </div>
+</main>
+<div class="stripes" aria-hidden="true"></div>
+<script>
+// Payment links: paste the business Venmo and PayPal links here when they're ready.
+var PAY = { venmo: '', paypal: '' };
+(function () {
+  var base = 'https://docs.google.com/forms/d/e/1FAIpQLScFtp3jLVZrPL2YYavTr-nM_K8k2khMMJh45QvE1Redq97-Zg/viewform';
+  var q = location.search.replace(/^\?/, '');
+  document.getElementById('regform').src = base + '?embedded=true' + (q ? '&' + q : '');
+  document.getElementById('regdirect').href = base + (q ? '?' + q : '');
+  var any = false;
+  ['venmo', 'paypal'].forEach(function (k) {
+    var a = document.getElementById(k);
+    if (PAY[k]) { a.href = PAY[k]; any = true; } else { a.style.display = 'none'; }
+  });
+  if (!any) { document.getElementById('paybtns').style.display = 'none'; document.getElementById('paysoon').style.display = 'block'; }
+})();
+</script>
+</body>
+</html>
