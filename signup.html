@@ -30,6 +30,12 @@ h1 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);fon
 .intro p{margin:0 0 6px;color:#dddce4}
 .formbox{background:#fff;border-radius:14px;overflow:hidden;margin:8px 0 18px;border:2px solid rgba(51,209,255,.55);box-shadow:0 0 26px rgba(51,209,255,.25)}
 .formbox iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:720px;border:0}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:0 0 18px}
+.steps li{counter-increment:s;background:var(--card,#121219);border:1px solid var(--line,#24242e);border-radius:12px;padding:14px 16px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#05121a;font-weight:800;margin-bottom:8px}
+.steps b{display:block;color:var(--glow);font-size:17px}
+.steps span{font-size:14px;color:var(--muted,#b9b9c6)}
+@media (max-width:720px){.steps{grid-template-columns:1fr}}
 .alt{font-size:14px;color:var(--muted);padding-bottom:28px}
 @media (max-width:560px){.brand img{height:auto;width:min(52vw,220px)}.back{font-size:14px}}
 </style>
@@ -48,8 +54,12 @@ h1 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);fon
   <div class="intro">
     <h1>Season 1 <span>sign-up</span></h1>
     <p>Sign-ups close Sunday, January 3, 2027. Divisions are announced Friday, January 8.</p>
-    <p>Have ready: cell phone, email, Facebook link, DartConnect and Discord usernames, your competition-card average, and your top 3 division choices.</p>
   </div>
+  <ol class="steps">
+    <li><b>Sign up</b><span>Name, email and a rough average. About 30 seconds.</span></li>
+    <li><b>Register</b><span>We email you a short player registration: DartConnect card, phone, division picks. Due Jan 5.</span></li>
+    <li><b>Get verified</b><span>Post a photo in #introductions and pass the cam check on Discord.</span></li>
+  </ol>
   <div class="formbox">
     <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf8cdZqjBeb180NEKcbmOBWdUxbSnxO0Tlqe15QO01NV6dFiA/viewform?embedded=true" title="DXA Season 1 sign-up form" loading="eager">Loading the sign-up form…</iframe>
   </div>
