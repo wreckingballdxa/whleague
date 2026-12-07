@@ -5,29 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sign Up | Darts Across America (DXA)</title>
 <meta name="description" content="Sign up for Darts Across America (DXA) Season 1, an online 501 darts league with divisions for every level.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/yellowtail.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--ink:#0b1f3a;--cream:#f7f4ee;--red:#e63946;--muted:#b8c4d6;--line:#2c4466}
+@font-face{font-family:Anton;src:url(/assets/fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Yellowtail;src:url(/assets/fonts/yellowtail.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#050507;--glow:#fff8f2;--blue:#33d1ff;--hot:#ff2d6f;--muted:#b9b9c6;--line:#24242e}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.5}
-a{color:var(--red)}
-.stripes{height:14px;background:repeating-linear-gradient(-45deg,#fff 0 14px,var(--red) 14px 28px)}
+body{margin:0;background:radial-gradient(ellipse 60% 50% at 10% 0%,rgba(51,209,255,.14),transparent 70%),radial-gradient(ellipse 50% 50% at 100% 100%,rgba(255,45,111,.12),transparent 70%),var(--bg);background-attachment:fixed;color:var(--glow);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:var(--blue)}a:hover{color:#7fe3ff}
+.stripes{height:4px;background:linear-gradient(90deg,var(--blue),var(--hot));box-shadow:0 0 14px rgba(51,209,255,.7)}
 header{border-bottom:1px solid var(--line)}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px}
-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0}
-.brand{font-family:Anton,Impact,sans-serif;font-size:24px;color:var(--cream);text-decoration:none;text-transform:uppercase}
-.brand span{color:var(--red)}
-.back{color:var(--cream);font-weight:600;text-decoration:none}
-.back:hover{color:var(--red)}
-.intro{padding:28px 0 18px}
-h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,7vw,64px);line-height:1;margin:0 0 10px}
-h1 span{color:var(--red)}
-.intro p{margin:0 0 6px;color:#d8e0ec}
-.formbox{background:#fff;border-radius:10px;overflow:hidden;margin:8px 0 18px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand img{height:44px;width:auto;display:block}
+.back{color:var(--glow);font-weight:600;text-decoration:none;white-space:nowrap}
+.back:hover{color:var(--blue);text-shadow:0 0 10px rgba(51,209,255,.8)}
+.intro{padding:30px 0 18px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0 0 12px;color:var(--blue);text-shadow:0 0 14px rgba(51,209,255,.5)}
+h1 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);font-size:1.15em;text-shadow:0 0 6px rgba(255,45,111,.9),0 0 18px rgba(255,45,111,.7),0 0 34px rgba(255,45,111,.4)}
+.intro p{margin:0 0 6px;color:#dddce4}
+.formbox{background:#fff;border-radius:14px;overflow:hidden;margin:8px 0 18px;border:2px solid rgba(51,209,255,.55);box-shadow:0 0 26px rgba(51,209,255,.25)}
 .formbox iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:720px;border:0}
 .alt{font-size:14px;color:var(--muted);padding-bottom:28px}
+@media (max-width:560px){.brand img{height:auto;width:min(52vw,220px)}.back{font-size:14px}}
 </style>
 </head>
 <body>
@@ -35,8 +39,8 @@ h1 span{color:var(--red)}
 <header>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="brand" href="/">Darts Across <span>America</span></a>
-      <a class="back" href="/">&larr; Back to league info</a>
+      <a class="brand" href="/" aria-label="Darts Across America home"><img src="/assets/logo-horizontal.png" alt="Darts Across America" width="900" height="146"></a>
+      <a class="back" href="/">&larr; League info</a>
     </nav>
   </div>
 </header>

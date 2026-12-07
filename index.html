@@ -7,83 +7,94 @@
 <meta name="description" content="Darts Across America (DXA): an online 501 singles darts league with divisions for every level. Play from anywhere, one match a week on your schedule.">
 <meta property="og:title" content="Darts Across America (DXA)">
 <meta property="og:description" content="Online 501 darts. Divisions for every level. Play from anywhere. Season 1 sign-ups are open.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://dartsacrossamerica.com/assets/og-image.jpg">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/yellowtail.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--ink:#0b1f3a;--ink2:#12294a;--cream:#f7f4ee;--orange:#e63946;--deep:#b22234;--muted:#b8c4d6;--line:#2c4466}
+@font-face{font-family:Anton;src:url(/assets/fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Yellowtail;src:url(/assets/fonts/yellowtail.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-800.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--bg:#050507;--bg2:#0e0e14;--card:#121219;--line:#24242e;--blue:#33d1ff;--blue2:#7fe3ff;--hot:#ff2d6f;--glow:#fff8f2;--muted:#b9b9c6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.55}
-a{color:var(--orange)}
-.stripes{height:14px;background:repeating-linear-gradient(-45deg,#fff 0 14px,var(--orange) 14px 28px)}
+body{margin:0;background:var(--bg);color:var(--glow);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+a{color:var(--blue)}a:hover{color:var(--blue2)}
+.stripes{height:4px;background:linear-gradient(90deg,var(--blue),var(--hot));box-shadow:0 0 14px rgba(51,209,255,.7),0 0 26px rgba(255,45,111,.4)}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:5;background:rgba(11,31,58,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0}
-.brand{font-family:Anton,Impact,sans-serif;font-size:24px;letter-spacing:.02em;color:var(--cream);text-decoration:none;text-transform:uppercase}
-.brand span{color:var(--orange)}
-.links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-.links a{color:var(--cream);text-decoration:none;font-weight:600;font-size:15px}
-.links a:hover{color:var(--orange)}
-.btn{display:inline-block;background:var(--orange);color:var(--ink)!important;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:6px;text-transform:uppercase;letter-spacing:.04em;font-size:15px;min-height:44px}
-.btn:hover{background:#ff5a66}
-.btn.ghost{background:transparent;color:var(--cream)!important;border:2px solid var(--cream)}
-h1,h2,h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;margin:0;font-weight:400;letter-spacing:.01em}
-.hero{padding:72px 0 64px;background:radial-gradient(ellipse at 50% 30%,#1e3e6c 0%,var(--ink) 70%)}
-.kicker{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-size:14px}
-.hero h1{font-size:clamp(56px,11vw,128px);margin:14px 0 10px}
-.hero h1 span{color:var(--orange);display:block}
-.hero p.lead{font-size:clamp(18px,2.4vw,22px);max-width:640px;margin:0 0 28px}
+header{position:sticky;top:0;z-index:5;background:rgba(5,5,7,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:10px 0}
+.brand{display:flex;align-items:center}
+.brand img{height:46px;width:auto;display:block}
+.links{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.links a{color:var(--glow);text-decoration:none;font-weight:600;font-size:15px}
+.links a:hover{color:var(--blue);text-shadow:0 0 10px rgba(51,209,255,.8)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#05121a!important;font-weight:800;text-decoration:none;padding:12px 24px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em;font-size:15px;min-height:44px;white-space:nowrap;box-shadow:0 0 18px rgba(51,209,255,.55);transition:box-shadow .2s,transform .2s}
+.btn:hover{box-shadow:0 0 28px rgba(51,209,255,.9);transform:translateY(-1px);color:#05121a!important;text-shadow:none!important}
+.btn.ghost{background:transparent;color:var(--glow)!important;border:2px solid var(--hot);box-shadow:0 0 14px rgba(255,45,111,.45),inset 0 0 10px rgba(255,45,111,.25)}
+.btn.ghost:hover{box-shadow:0 0 24px rgba(255,45,111,.8),inset 0 0 12px rgba(255,45,111,.35);color:var(--glow)!important}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1.02;margin:0;font-weight:400;letter-spacing:.01em}
+.script,h1 span,h2 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);text-shadow:0 0 6px rgba(255,45,111,.9),0 0 18px rgba(255,45,111,.75),0 0 36px rgba(255,45,111,.45);letter-spacing:0;font-weight:400}
+.hero{padding:64px 0 60px;background:radial-gradient(ellipse 60% 70% at 15% 10%,rgba(51,209,255,.16),transparent 70%),radial-gradient(ellipse 50% 60% at 95% 90%,rgba(255,45,111,.14),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero-logo{width:100%;height:auto;display:block}
+.kicker{font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-size:14px;text-shadow:0 0 10px rgba(51,209,255,.6)}
+.hero h1{font-size:clamp(52px,8vw,104px);margin:14px 0 12px;color:var(--blue);text-shadow:0 0 14px rgba(51,209,255,.55)}
+.hero h1 span{display:block;font-size:1.15em;line-height:1.1;margin-top:-.05em;transform:rotate(-4deg);transform-origin:left}
+.hero p.lead{font-size:clamp(18px,2.3vw,21px);max-width:600px;margin:0 0 28px;color:#e6e4ea}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
-.dates{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:2px solid var(--line)}
+.dates{display:flex;gap:22px 26px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .dates div{font-size:14px;color:var(--muted)}
-.dates b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;color:var(--cream);text-transform:uppercase}
-section{padding:72px 0}
-section.alt{background:var(--ink2)}
-section h2{font-size:clamp(40px,6vw,64px);margin-bottom:12px}
-section h2 span{color:var(--orange)}
+.dates b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;color:var(--glow);text-transform:uppercase}
+.dates div:nth-child(odd) b{color:var(--blue);text-shadow:0 0 10px rgba(51,209,255,.5)}
+section{padding:76px 0;position:relative;scroll-margin-top:72px}
+section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(40px,6vw,64px);margin-bottom:12px;color:var(--blue);text-shadow:0 0 12px rgba(51,209,255,.4)}
+section h2 span{font-size:1.15em}
 .sub{color:var(--muted);max-width:680px;margin:0 0 32px;font-size:18px}
 .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:var(--ink2);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;padding:22px}
-section.alt .card{background:var(--ink)}
-.card h3{font-size:26px;margin-bottom:8px}
-.card p{margin:0;color:#d8e0ec}
-.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:rgba(51,209,255,.6);box-shadow:0 0 22px rgba(51,209,255,.18)}
+.card h3{font-size:26px;margin-bottom:8px;color:var(--glow)}
+.card p{margin:0;color:#d4d3dc}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 table{width:100%;border-collapse:collapse;min-width:640px}
-th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
-th{background:#183259;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+th,td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{background:#17171f;color:var(--blue);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
 td.num,th.num{text-align:right}
 tr.invite td{color:var(--muted)}
-.notes{margin-top:22px;display:grid;gap:10px;color:#d8e0ec}
-.notes b{color:var(--cream)}
+.notes{margin-top:22px;display:grid;gap:10px;color:#d4d3dc}
+.notes b{color:var(--blue)}
 .timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.step{background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:18px}
-section:not(.alt) .step{background:var(--ink2)}
-.step .wk{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--orange);text-transform:uppercase}
-.step p{margin:4px 0 0;color:#d8e0ec;font-size:15px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .wk{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--blue);text-transform:uppercase;text-shadow:0 0 10px rgba(51,209,255,.45)}
+.step p{margin:4px 0 0;color:#d4d3dc;font-size:15px}
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.rules ul,.rules ol{margin:8px 0 0;padding-left:20px;color:#d8e0ec}
+.rules ul,.rules ol{margin:8px 0 0;padding-left:20px;color:#d4d3dc}
 .rules li{margin:6px 0}
 .pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.price{font-family:Anton,Impact,sans-serif;font-size:44px;color:var(--orange)}
+.price{font-family:Anton,Impact,sans-serif;font-size:46px;color:var(--glow);text-shadow:0 0 8px rgba(255,45,111,.8),0 0 22px rgba(255,45,111,.5)}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.tags span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
-.signup{text-align:center;background:var(--orange);color:var(--ink)}
-.signup h2 span{color:var(--cream)}
-.signup p{font-size:19px;max-width:620px;margin:0 auto 26px}
-.signup .btn{background:var(--ink);color:var(--cream)!important}
-.signup .btn:hover{background:#183259}
-.signup ul{list-style:none;padding:0;margin:0 auto 28px;max-width:560px;text-align:left;display:grid;gap:6px;font-weight:600}
-.signup li::before{content:"\2713  ";font-weight:800}
-.post{background:var(--ink);border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:8px;padding:28px;max-width:820px}
-.post .meta{color:var(--orange);font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-.post h3{font-size:clamp(28px,4vw,40px);margin:10px 0 14px}
-.post p{color:#d8e0ec;margin:0 0 14px}
-.post ul{color:#d8e0ec;margin:0 0 18px;padding-left:20px}
+.tags span{border:1px solid rgba(51,209,255,.45);color:#e6e4ea;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;box-shadow:inset 0 0 10px rgba(51,209,255,.12)}
+.signup{text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 0%,rgba(51,209,255,.18),transparent 70%),radial-gradient(ellipse 60% 80% at 50% 110%,rgba(255,45,111,.18),transparent 70%),var(--bg);border-top:1px solid var(--line)}
+.signup p{font-size:19px;max-width:620px;margin:0 auto 26px;color:#e6e4ea}
+.signup ul{list-style:none;padding:0;margin:0 auto 30px;max-width:560px;text-align:left;display:grid;gap:8px;font-weight:600}
+.signup li::before{content:"\2713  ";font-weight:800;color:var(--blue)}
+.post{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px;max-width:820px;box-shadow:0 0 30px rgba(51,209,255,.08)}
+.post .meta{color:var(--blue);font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.post h3{font-size:clamp(28px,4vw,40px);margin:10px 0 14px;color:var(--glow)}
+.post p{color:#d4d3dc;margin:0 0 14px}
+.post ul{color:#d4d3dc;margin:0 0 18px;padding-left:20px}
 .post li{margin:4px 0}
-footer{padding:28px 0;color:var(--muted);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media (max-width:640px){.links a:not(.btn){display:none}section{padding:56px 0}}
+footer{padding:28px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:34px;width:auto;display:block}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-logo{max-width:420px;margin:0 auto}}
+@media (max-width:640px){nav{flex-wrap:nowrap}.links a:not(.btn){display:none}section{padding:56px 0}.brand img{height:auto;width:min(58vw,240px)}.btn{padding:10px 18px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -91,7 +102,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="brand" href="#top">Darts Across <span>America</span></a>
+      <a class="brand" href="#top" aria-label="Darts Across America home"><img src="/assets/logo-horizontal.png" alt="Darts Across America" width="900" height="146"></a>
       <div class="links">
         <a href="#news">News</a>
         <a href="#why">Why play</a>
@@ -108,6 +119,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <main id="top">
   <div class="hero">
     <div class="wrap">
+     <div class="hero-grid">
+      <div>
       <div class="kicker">DXA · Online 501 darts league</div>
       <h1>Play from <span>anywhere</span></h1>
       <p class="lead">A divisional 501 singles league for every level. One match a week, on your schedule, scored in DartConnect with video on Discord.</p>
@@ -121,6 +134,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div><b>Jan 11</b>Week 1 begins</div>
         <div><b>Mar 15</b>Online Finals Night</div>
       </div>
+      </div>
+      <img class="hero-logo" src="/assets/logo-stacked.png" alt="Darts Across America logo" width="1100" height="531">
+     </div>
     </div>
   </div>
 
@@ -248,7 +264,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
   <section class="signup" id="signup">
     <div class="wrap">
-      <h2>Season 1 <span>sign-ups open</span></h2>
+      <h2>Season 1 <span>sign-ups are open</span></h2>
       <p>Sign-ups close Sunday, January 3, 2027. Have these ready:</p>
       <ul>
         <li>Cell phone, email and Facebook profile link</li>
@@ -263,7 +279,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <div>© 2027 Darts Across America (DXA) · Commissioner Eric "Wreckingball"</div>
+    <div style="display:flex;gap:14px;align-items:center"><img src="/assets/favicon.png" alt="" width="34" height="34"><span>© 2027 Darts Across America (DXA) · Commissioner Eric "Wreckingball"</span></div>
     <div><a href="/signup">Sign up</a></div>
   </div>
 </footer>
