@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | Darts Across America (DXA)</title>
+<meta name="description" content="Official Darts Across America (DXA) merch: hats, beanies, polos and dart cases.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/yellowtail.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anton;src:url(/assets/fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Yellowtail;src:url(/assets/fonts/yellowtail.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#050507;--glow:#fff8f2;--blue:#33d1ff;--hot:#ff2d6f;--muted:#b9b9c6;--line:#24242e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 60% 50% at 10% 0%,rgba(51,209,255,.14),transparent 70%),radial-gradient(ellipse 50% 50% at 100% 100%,rgba(255,45,111,.12),transparent 70%),var(--bg);background-attachment:fixed;color:var(--glow);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:var(--blue)}a:hover{color:#7fe3ff}
+.stripes{height:4px;background:linear-gradient(90deg,var(--blue),var(--hot));box-shadow:0 0 14px rgba(51,209,255,.7)}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand img{height:44px;width:auto;display:block}
+.back{color:var(--glow);font-weight:600;text-decoration:none;white-space:nowrap}
+.back:hover{color:var(--blue);text-shadow:0 0 10px rgba(51,209,255,.8)}
+.intro{padding:30px 0 18px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0 0 12px;color:var(--blue);text-shadow:0 0 14px rgba(51,209,255,.5)}
+h1 span{font-family:Yellowtail,cursive;text-transform:none;color:var(--glow);font-size:1.15em;text-shadow:0 0 6px rgba(255,45,111,.9),0 0 18px rgba(255,45,111,.7),0 0 34px rgba(255,45,111,.4)}
+.intro p{margin:0 0 6px;color:#dddce4}
+.formbox{background:#fff;border-radius:14px;overflow:hidden;margin:8px 0 18px;border:2px solid rgba(51,209,255,.55);box-shadow:0 0 26px rgba(51,209,255,.25)}
+.formbox iframe{display:block;width:100%;height:calc(100vh - 120px);min-height:720px;border:0}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0;margin:0 0 18px}
+.steps li{counter-increment:s;background:var(--card,#121219);border:1px solid var(--line,#24242e);border-radius:12px;padding:14px 16px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#05121a;font-weight:800;margin-bottom:8px}
+.steps b{display:block;color:var(--glow);font-size:17px}
+.steps span{font-size:14px;color:var(--muted,#b9b9c6)}
+@media (max-width:720px){.steps{grid-template-columns:1fr}}
+.shop{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:8px 0 22px}
+.item{display:block;background:var(--card,#121219);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--glow);transition:border-color .2s,box-shadow .2s}
+.item:hover{border-color:rgba(51,209,255,.6);box-shadow:0 0 22px rgba(51,209,255,.18);color:var(--glow)}
+.item img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#fff}
+.item div{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:14px 16px}
+.item b{font-size:17px}.item span{color:var(--blue);font-weight:600;white-space:nowrap}
+.btn{display:inline-block;background:var(--hot);color:#fff;font-weight:600;text-decoration:none;padding:12px 24px;border-radius:999px;box-shadow:0 0 18px rgba(255,45,111,.55)}
+.btn:hover{color:#fff;box-shadow:0 0 26px rgba(255,45,111,.8)}
+.note{font-size:14px;color:var(--muted);padding:14px 0 28px}
+@media (max-width:560px){.shop{grid-template-columns:1fr}}
+@media (max-width:560px){.brand img{height:auto;width:min(52vw,220px)}.back{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="stripes" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/" aria-label="Darts Across America home"><img src="/assets/logo-horizontal.png" alt="Darts Across America" width="900" height="146"></a>
+      <a class="back" href="/">&larr; League info</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <h1>DXA <span>shop</span></h1>
+    <p>Official Darts Across America merch. Tap an item to see sizes and colors and check out in our store.</p>
+  </div>
+  <div class="shop">
+    <a class="item" href="https://darts-across-america-shop.fourthwall.com/products/dxa-dart-case-crossbody-bag" target="_blank" rel="noopener"><img src="https://imgproxy.fourthwall.dev/qtRxRhQMFA8i_5GGHv5CldktVvqufOd3EzOitwLFlMw/w:720/sm:1/enc/cyg9V6orH5gSUgYc/cmsZLaZXClQjS_BX/YCj2UFpFg3uHB6N2/eITMk09ngu3dTaB3/fhDYgDqYPqbDu499/RjP1a0bX6CyhCJ1o/VczYXHv59f_T_Do5/TzmUV_aqj_dvafTR/0OjrXrCiEfE5G_8X/GKXWEZCNgBrL7Uad/dDguy__zbN6BuFQn/usTU4nyKNlKW4tTh/Yaq7qXXgqf-HE5bc/WFXb1YrDKpZfemdY/N7ja_QFHwhk.webp" alt="DXA Dart Case Crossbody Bag" loading="lazy" width="720" height="720"><div><b>DXA Dart Case Crossbody Bag</b><span>$35</span></div></a>
+    <a class="item" href="https://darts-across-america-shop.fourthwall.com/products/dxa-dad-hat" target="_blank" rel="noopener"><img src="https://imgproxy.fourthwall.dev/m6nHMlHMewPC2VdL2TGFAV7KOt-57Kgq6H3BTfbbgUY/w:720/sm:1/enc/kQ8v4kNhDxlrvi0z/pn2zT76CHidBNBmO/s-S2SCXdmh-8gHF8/0HUTkKF-T2ArC2Qz/2mjCfK6tKv0xCtxU/jADjW5Kwt1zwLM8_/Vpj43mv_siyuKE5G/l-j5hrLifjja1ZWh/H5-_4N7Cztf6CQSg/j5WF1_sSmjeyWN0B/aTN4bNy_XBIECHqm/AMc1DE2820SlfdP6/u5THGFnr_GtsgzjY/XdVzloZdlzMh3uo8/wXi-jeu672U.jpg" alt="DXA Dad Hat" loading="lazy" width="720" height="720"><div><b>DXA Dad Hat</b><span>$25</span></div></a>
+    <a class="item" href="https://darts-across-america-shop.fourthwall.com/products/dxa-cuffed-beanie" target="_blank" rel="noopener"><img src="https://imgproxy.fourthwall.dev/3qyFck8kkCK8BlhqUCoqnXWtyIlqJZUVedTI5W4OfFU/w:720/sm:1/enc/zFoPBq_nkVGt3wfh/rhg5DOHoxCMhyLgL/WUpScOIKLJJBkSL-/q13fwEjMZFLV5Hcq/4MOAMJpT60Ns-0vi/BWNRDL26yu-sQY_m/tmj9q03ezJYMkIiv/nD1rzGc6hQB-EOWt/q4cDNl7I4NDR_DC6/ooJuONfBcAAsq93v/7ygWARI4Vu6Qdcfz/7ErdlLJ8XELV7kG3/FWa8NskKJCUU0X54/kTRUj3TyPX3HROKK/u5Vuu82LcGM.jpg" alt="DXA Cuffed Beanie" loading="lazy" width="720" height="720"><div><b>DXA Cuffed Beanie</b><span>$25</span></div></a>
+    <a class="item" href="https://darts-across-america-shop.fourthwall.com/products/darts-across-america-polo-shirt" target="_blank" rel="noopener"><img src="https://imgproxy.fourthwall.dev/ovHtjbO5e-zlu2R_Lji7hPLQjcA4gZRymanqdGlFnWk/w:720/sm:1/enc/ha0268n-Km3MLT3_/8xp07eUMmAcEGthR/c2mldxPYXUOV2-AN/dz0x6d_YNmhRD3jn/eJzJHIrN1JXoHxWc/sOpp2mDYpi8_gwzZ/MUfMkjjZ84shapaw/QKM2vGMmUWnJAMpL/fky2chl8k1P6LoYn/AevhPdzaOXSw0OmO/C25KfxRdhRLy1KYJ/Fjto4tJkwFv2znhr/74bvoQZSnpho5k4D/uyBO8n1Q2V_r-J1k/V5BuCICOb4E.jpg" alt="Darts Across America Polo Shirt" loading="lazy" width="720" height="720"><div><b>Darts Across America Polo Shirt</b><span>$50</span></div></a>
+  </div>
+  <a class="btn" href="https://darts-across-america-shop.fourthwall.com/" target="_blank" rel="noopener">Visit the full shop</a>
+  <p class="note">Checkout and shipping are handled by our store partner, Fourthwall.</p>
+</main>
+<div class="stripes" aria-hidden="true"></div>
+</body>
+</html>
